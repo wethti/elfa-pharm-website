@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Проблеми шкіри та волосся — Elfa Pharm</title>
+  <meta name="description" content="Оберіть свою проблему шкіри або волосся та знайдіть відповідний засіб Elfa Pharm. Атопія, сухість, акне, чутлива шкіра та інші.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <nav class="nav" role="navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-name">Elfa Pharm</span>
+        <span class="nav__logo-sub" data-i18n="footer.tagline">Краса та здоров'я</span>
+      </a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">Головна</a>
+        <a href="about.html" class="nav__link" data-i18n="nav.about">Про компанію</a>
+        <a href="index.html#products" class="nav__link" data-i18n="nav.products">Продукція</a>
+        <a href="skin-problems.html" class="nav__link active" data-i18n="nav.problems">Проблеми шкіри</a>
+        <a href="components.html" class="nav__link" data-i18n="nav.catalog">Компоненти</a>
+        <a href="blog/index.html" class="nav__link" data-i18n="nav.blog">Блог</a>
+        <a href="contacts.html" class="nav__link" data-i18n="nav.contacts">Контакти</a>
+      </div>
+      <div class="nav__actions">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="ua">UA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" role="dialog" aria-modal="true">
+    <a href="index.html" class="mobile-menu__link" data-i18n="nav.home">Головна</a>
+    <a href="about.html" class="mobile-menu__link" data-i18n="nav.about">Про компанію</a>
+    <a href="index.html#products" class="mobile-menu__link" data-i18n="nav.products">Продукція</a>
+    <a href="skin-problems.html" class="mobile-menu__link" data-i18n="nav.problems">Проблеми шкіри</a>
+    <a href="components.html" class="mobile-menu__link" data-i18n="nav.catalog">Компоненти</a>
+    <a href="blog/index.html" class="mobile-menu__link" data-i18n="nav.blog">Блог</a>
+    <a href="contacts.html" class="mobile-menu__link" data-i18n="nav.contacts">Контакти</a>
+    <div class="mobile-menu__lang">
+      <button class="mobile-menu__lang-btn active" data-lang="ua">UA</button>
+      <button class="mobile-menu__lang-btn" data-lang="en">EN</button>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero" aria-label="Skin problems hero">
+      <div class="page-hero__bg-circle" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow reveal" data-i18n="problems.eyebrow">Проблеми шкіри та волосся</span>
+        <h1 class="display-lg reveal reveal-d1" style="margin:1.25rem 0 1.5rem;max-width:20ch;" data-i18n="problems.title">Знайдіть рішення для вашої шкіри</h1>
+        <p class="lead reveal reveal-d2" data-i18n="problems.subtitle">Оберіть тип проблеми, щоб дізнатися про рекомендовані засоби Elfa Pharm.</p>
+      </div>
+    </section>
+
+    <!-- SKIN TYPE QUIZ -->
+    <section class="section" aria-label="Skin type quiz">
+      <div class="container">
+        <div class="section__header section__header--center reveal">
+          <span class="eyebrow">Визначте свій тип шкіри</span>
+          <h2 class="display-md">Який у вас тип шкіри?</h2>
+          <p class="lead">Оберіть характеристику, що найкраще описує стан вашої шкіри протягом дня.</p>
+        </div>
+
+        <div class="grid-4" data-stagger="60">
+          <div class="problem-card reveal" onclick="this.style.boxShadow='0 0 0 2px var(--green-mid)'">
+            <div class="problem-card__icon" aria-hidden="true">🏜️</div>
+            <h3 class="problem-card__title">Суха шкіра</h3>
+            <p class="problem-card__text">Відчуття стягнення, лущення, дрібні зморшки, тьмяний колір. Потребує інтенсивного зволоження та живлення.</p>
+            <div class="problem-card__products">
+              <a href="products/hyaluron5-med.html"><span class="tag" style="cursor:pointer;">Hyaluron5 Med →</span></a>
+              <a href="products/atopi-med.html"><span class="tag" style="cursor:pointer;">Atopi Med →</span></a>
+            </div>
+          </div>
+          <div class="problem-card reveal reveal-d1" onclick="this.style.boxShadow='0 0 0 2px var(--green-mid)'">
+            <div class="problem-card__icon" aria-hidden="true">💧</div>
+            <h3 class="problem-card__title">Жирна шкіра</h3>
+            <p class="problem-card__text">Блиск, розширені пори, схильність до висипань. Потребує легкого зволоження без закупорювання пор.</p>
+            <div class="problem-card__products">
+              <a href="products/hyaluron5-med.html"><span class="tag" style="cursor:pointer;">Hyaluron5 Serum →</span></a>
+            </div>
+          </div>
+          <div class="problem-card reveal reveal-d2" onclick="this.style.boxShadow='0 0 0 2px var(--green-mid)'">
+            <div class="problem-card__icon" aria-hidden="true">🔀</div>
+            <h3 class="problem-card__title">Комбінована шкіра</h3>
+            <p class="problem-card__text">Жирна Т-зона (лоб, ніс, підборіддя) та суха або нормальна решта обличчя. Потребує балансуючого догляду.</p>
+            <div class="problem-card__products">
+              <a href="products/hyaluron5-med.html"><span class="tag" style="cursor:pointer;">Hyaluron5 Med →</span></a>
+            </div>
+          </div>
+          <div class="problem-card reveal reveal-d3" onclick="this.style.boxShadow='0 0 0 2px var(--green-mid)'">
+            <div class="problem-card__icon" aria-hidden="true">🌿</div>
+            <h3 class="problem-card__title">Нормальна шкіра</h3>
+            <p class="problem-card__text">Збалансована, без особливих проблем. Потребує підтримуючого догляду та профілактики старіння.</p>
+            <div class="problem-card__products">
+              <a href="products/hyaluron5-med.html"><span class="tag" style="cursor:pointer;">Hyaluron5 Med →</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKIN CONCERNS -->
+    <section class="section--muted section" aria-label="Specific skin concerns">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">Конкретні проблеми</span>
+          <h2 class="display-md">Оберіть свою ситуацію</h2>
+        </div>
+
+        <div class="grid-3" data-stagger="80">
+          <div class="problem-card reveal">
+            <div class="problem-card__icon" aria-hidden="true">🔴</div>
+            <h3 class="problem-card__title">Атопічний дерматит</h3>
+            <p class="problem-card__text">Хронічне запалення, свербіж, сухість, почервоніння. Особливо часто у дітей. Потребує еможентів і делікатного очищення.</p>
+            <div class="problem-card__products">
+              <a href="products/atopi-med.html"><span class="tag" style="cursor:pointer;">Atopi Med →</span></a>
+              <a href="blog/atopic-skin.html"><span class="tag" style="cursor:pointer;background:transparent;color:var(--text-muted);">Стаття →</span></a>
+            </div>
+          </div>
+
+          <div class="problem-card reveal reveal-d1">
+            <div class="problem-card__icon" aria-hidden="true">⚡</div>
+            <h3 class="problem-card__title">Чутлива шкіра</h3>
+            <p class="problem-card__text">Реагує на косметику, погоду, стрес. Схильна до почервоніння та подразнення. Потребує мінімалістичних гіпоалергенних формул.</p>
+            <div class="problem-card__products">
+              <a href="products/atopi-med.html"><span class="tag" style="cursor:pointer;">Atopi Med →</span></a>
+            </div>
+          </div>
+
+          <div class="problem-card reveal reveal-d2">
+            <div class="problem-card__icon" aria-hidden="true">💦</div>
+            <h3 class="problem-card__title">Зневоднена шкіра</h3>
+            <p class="problem-card__text">Відчуття стягнення, тьмяність, дрібна сітка зморшок при посмішці. Може бути при будь-якому типі шкіри.</p>
+            <div class="problem-card__products">
+              <a href="products/hyaluron5-med.html"><span class="tag" style="cursor:pointer;">Hyaluron5 Med →</span></a>
+              <a href="blog/hyaluronic-acid.html"><span class="tag" style="cursor:pointer;background:transparent;color:var(--text-muted);">Стаття →</span></a>
+            </div>
+          </div>
+
+          <div class="problem-card reveal">
+            <div class="problem-card__icon" aria-hidden="true">🌸</div>
+            <h3 class="problem-card__title">Перші ознаки старіння</h3>
+            <p class="problem-card__text">Перші зморшки, зниження пружності, нерівний тон. Профілактичний вік-догляд після 25 років.</p>
+            <div class="problem-card__products">
+              <a href="products/hyaluron5-med.html"><span class="tag" style="cursor:pointer;">Hyaluron5 Med →</span></a>
+            </div>
+          </div>
+
+          <div class="problem-card reveal reveal-d1">
+            <div class="problem-card__icon" aria-hidden="true">🍼</div>
+            <h3 class="problem-card__title">Для малюків та вагітних</h3>
+            <p class="problem-card__text">Делікатна дитяча шкіра та шкіра під час вагітності потребують гіпоалергенних формул без небезпечних компонентів.</p>
+            <div class="problem-card__products">
+              <a href="products/atopi-med.html"><span class="tag" style="cursor:pointer;">Atopi Med →</span></a>
+            </div>
+          </div>
+
+          <div class="problem-card reveal reveal-d2">
+            <div class="problem-card__icon" aria-hidden="true">🌺</div>
+            <h3 class="problem-card__title">Інтимна гігієна</h3>
+            <p class="problem-card__text">Звичайне мило порушує природний pH. Потрібен спеціальний засіб для підтримки балансу та здоров'я мікрофлори.</p>
+            <div class="problem-card__products">
+              <a href="products/intimo-med.html"><span class="tag" style="cursor:pointer;">Intimo+ Med →</span></a>
+            </div>
+          </div>
+
+          <div class="problem-card reveal">
+            <div class="problem-card__icon" aria-hidden="true">🌙</div>
+            <h3 class="problem-card__title">Нічний догляд</h3>
+            <p class="problem-card__text">Нічний час — найефективніший для регенерації. Нічний крем з ГК поновлює запас вологи та активізує клітинне відновлення.</p>
+            <div class="problem-card__products">
+              <a href="products/hyaluron5-med.html"><span class="tag" style="cursor:pointer;">Hyaluron5 Night →</span></a>
+            </div>
+          </div>
+
+          <div class="problem-card reveal reveal-d1">
+            <div class="problem-card__icon" aria-hidden="true">☀️</div>
+            <h3 class="problem-card__title">Фотозахист</h3>
+            <p class="problem-card__text">УФ-промені — головна причина передчасного старіння. Денний крем SPF 15 + активне зволоження від Hyaluron5 Med.</p>
+            <div class="problem-card__products">
+              <a href="products/hyaluron5-med.html"><span class="tag" style="cursor:pointer;">Hyaluron5 Day SPF 15 →</span></a>
+            </div>
+          </div>
+
+          <div class="problem-card reveal reveal-d2">
+            <div class="problem-card__icon" aria-hidden="true">👁️</div>
+            <h3 class="problem-card__title">Зона навколо очей</h3>
+            <p class="problem-card__text">Найтонша шкіра на обличчі. Перші зморшки, набряки, темні кола — потребує спеціального крему для очей.</p>
+            <div class="problem-card__products">
+              <a href="products/hyaluron5-med.html"><span class="tag" style="cursor:pointer;">Hyaluron5 Eye →</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="quiz-section" aria-label="Find your product">
+      <div class="container">
+        <div class="quiz-inner" style="text-align:center;">
+          <h2 class="display-md reveal" style="color:#fff;margin-bottom:1rem;">Не можете визначитись?</h2>
+          <p class="reveal reveal-d1" style="color:rgba(255,255,255,.65);font-size:1rem;max-width:48ch;margin:0 auto 2.5rem;">
+            Зв'яжіться з нами — наші спеціалісти допоможуть підібрати оптимальний засіб для вашого типу шкіри.
+          </p>
+          <div class="reveal reveal-d2" style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+            <a href="contacts.html" class="btn btn--white btn--lg">Зв'язатися з нами</a>
+            <a href="components.html" class="btn btn--ghost btn--lg" style="color:#fff;border-color:rgba(255,255,255,.25);">Каталог компонентів</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <span class="footer__brand-name">Elfa Pharm</span>
+          <span class="footer__brand-tag" data-i18n="footer.tagline">Краса та здоров'я</span>
+          <p class="footer__desc" data-i18n="footer.desc">Міжнародний бренд інноваційних фармацевтичних та косметичних засобів.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/ElfaPharmUA" class="social-link" aria-label="Facebook" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M12 2h-2a3 3 0 0 0-3 3v2H5v3h2v5h3v-5h2l1-3h-3V5a1 1 0 0 1 1-1h2V2z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/></svg></a>
+            <a href="https://www.instagram.com/elfa.pharm.cosmetics" class="social-link" aria-label="Instagram" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3.5" stroke="currentColor" stroke-width="1.25"/><circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.25"/><circle cx="11.5" cy="4.5" r=".75" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__col-title" data-i18n="footer.nav">Навігація</p>
+          <a href="index.html" class="footer__link" data-i18n="nav.home">Головна</a>
+          <a href="about.html" class="footer__link" data-i18n="nav.about">Про компанію</a>
+          <a href="blog/index.html" class="footer__link" data-i18n="nav.blog">Блог</a>
+          <a href="contacts.html" class="footer__link" data-i18n="nav.contacts">Контакти</a>
+        </div>
+        <div>
+          <p class="footer__col-title" data-i18n="footer.products">Продукція</p>
+          <a href="products/atopi-med.html" class="footer__link">Atopi Med</a>
+          <a href="products/hyaluron5-med.html" class="footer__link">Hyaluron5 Med</a>
+          <a href="products/intimo-med.html" class="footer__link">Intimo+ Med</a>
+        </div>
+        <div>
+          <p class="footer__col-title" data-i18n="footer.contacts">Контакти</p>
+          <a href="tel:+380444514740" class="footer__link">+38 (044) 451 47 40</a>
+          <a href="mailto:info@elfapharm.com" class="footer__link">info@elfapharm.com</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span data-i18n="footer.copyright">© 2026 Elfa Pharm. Усі права захищені.</span>
+        <div class="footer__legal">
+          <a href="#" data-i18n="footer.privacy">Політика конфіденційності</a>
+          <a href="#" data-i18n="footer.terms">Умови використання</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 12V4M8 4L4 8M8 4L12 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <script src="js/main.js"></script>
+</body>
+</html>

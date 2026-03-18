@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elfa Pharm — Краса та здоров'я / Beauty &amp; Health</title>
+  <meta name="description" content="Elfa Pharm — міжнародний бренд дерматологічної косметики. 15 ліній продукції, 25 країн, ISO GMP. Atopi Med, Hyaluron5 Med, Intimo+ Med.">
+  <meta property="og:title" content="Elfa Pharm — Beauty begins with health">
+  <meta property="og:description" content="International dermatological cosmetics brand. 15 product lines, 25 countries.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- ====== NAVIGATION ====== -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo" aria-label="Elfa Pharm — Home">
+        <span class="nav__logo-name">Elfa Pharm</span>
+        <span class="nav__logo-sub" data-i18n="footer.tagline">Краса та здоров'я</span>
+      </a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link active" data-i18n="nav.home">Головна</a>
+        <a href="about.html" class="nav__link" data-i18n="nav.about">Про компанію</a>
+        <a href="#products" class="nav__link" data-i18n="nav.products">Продукція</a>
+        <a href="skin-problems.html" class="nav__link" data-i18n="nav.problems">Проблеми шкіри</a>
+        <a href="components.html" class="nav__link" data-i18n="nav.catalog">Компоненти</a>
+        <a href="blog/index.html" class="nav__link" data-i18n="nav.blog">Блог</a>
+        <a href="contacts.html" class="nav__link" data-i18n="nav.contacts">Контакти</a>
+      </div>
+      <div class="nav__actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button class="lang-btn active" data-lang="ua" aria-label="Українська">UA</button>
+          <button class="lang-btn" data-lang="en" aria-label="English">EN</button>
+        </div>
+        <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <a href="index.html" class="mobile-menu__link" data-i18n="nav.home">Головна</a>
+    <a href="about.html" class="mobile-menu__link" data-i18n="nav.about">Про компанію</a>
+    <a href="#products" class="mobile-menu__link" data-i18n="nav.products">Продукція</a>
+    <a href="skin-problems.html" class="mobile-menu__link" data-i18n="nav.problems">Проблеми шкіри</a>
+    <a href="components.html" class="mobile-menu__link" data-i18n="nav.catalog">Компоненти</a>
+    <a href="blog/index.html" class="mobile-menu__link" data-i18n="nav.blog">Блог</a>
+    <a href="contacts.html" class="mobile-menu__link" data-i18n="nav.contacts">Контакти</a>
+    <div class="mobile-menu__lang">
+      <button class="mobile-menu__lang-btn active" data-lang="ua">UA</button>
+      <button class="mobile-menu__lang-btn" data-lang="en">EN</button>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ====== HERO ====== -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__ornament" aria-hidden="true"></div>
+
+      <div class="hero__content container">
+        <div class="hero__text">
+          <div class="hero__eyebrow">
+            <span class="eyebrow--gold eyebrow">
+              <svg width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true">
+                <circle cx="5" cy="5" r="4" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="5" cy="5" r="1.5" fill="currentColor"/>
+              </svg>
+              <span data-i18n="hero.eyebrow">Дерматологічна косметика</span>
+            </span>
+          </div>
+
+          <h1 class="display-xl hero__title">
+            <span data-i18n="hero.title" data-html="true">Краса бере початок <em>зі здоров'я</em></span>
+          </h1>
+
+          <p class="hero__subtitle" data-i18n="hero.subtitle">
+            Наукові формули, розроблені дерматологами для щоденного догляду за шкірою.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#products" class="btn btn--primary btn--lg">
+              <span data-i18n="hero.cta1">Обрати засіб</span>
+              <span class="btn__icon" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
+            <a href="skin-problems.html" class="btn btn--ghost btn--lg">
+              <span data-i18n="hero.cta2">Пройти тест</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="container" style="position:relative;z-index:1;">
+        <div class="stats-strip reveal">
+          <div class="stat-item">
+            <span class="stat__num">
+              <span class="counter" data-target="1997" data-suffix="">1997</span>
+            </span>
+            <span class="stat__label" data-i18n="stat.founded.label">Рік заснування</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat__num">
+              <span class="counter" data-target="25" data-suffix="+">25+</span>
+            </span>
+            <span class="stat__label" data-i18n="stat.countries.label">Країн присутності</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat__num">
+              <span class="counter" data-target="15" data-suffix="">15</span>
+            </span>
+            <span class="stat__label" data-i18n="stat.lines.label">Ліній продукції</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat__num" data-i18n="stat.cert.num">Сертифікат</span>
+            <span class="stat__label" data-i18n="stat.cert.label">ISO GMP</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ====== PRODUCT LINES ====== -->
+    <section class="section" id="products" aria-label="Product lines">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow" data-i18n="products.eyebrow">Лінії продукції</span>
+          <h2 class="display-md" data-i18n="products.title">Наукові формули для кожного типу шкіри</h2>
+          <p class="lead" data-i18n="products.subtitle">Три спеціалізовані лінії, розроблені разом із дерматологами.</p>
+        </div>
+
+        <div class="grid-3" data-stagger="100">
+          <!-- Atopi Med -->
+          <article class="product-card reveal" aria-label="Atopi Med product line">
+            <div class="product-card__img">
+              <img
+                src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=640&q=80&auto=format"
+                alt="Atopi Med — догляд за чутливою шкірою"
+                loading="lazy"
+                width="640" height="400"
+              >
+              <div class="product-card__badge">
+                <span class="eyebrow" data-i18n="atopi.badge">Чутлива шкіра</span>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__name" data-i18n="atopi.name">Atopi Med</h3>
+              <p class="product-card__desc" data-i18n="atopi.desc">Спеціалізований догляд для атопічної та чутливої шкіри. Гіпоалергенні формули з потрійним ліпідним комплексом.</p>
+              <div class="product-card__footer">
+                <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                  <span class="tag">Крем</span>
+                  <span class="tag">Молочко</span>
+                  <span class="tag">Гель</span>
+                  <span class="tag">Олія</span>
+                </div>
+                <a href="products/atopi-med.html" class="btn btn--ghost btn--sm" data-i18n="products.view">Детальніше</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Hyaluron5 Med -->
+          <article class="product-card reveal reveal-d1" aria-label="Hyaluron5 Med product line">
+            <div class="product-card__img">
+              <img
+                src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=640&q=80&auto=format"
+                alt="Hyaluron5 Med — глибоке зволоження"
+                loading="lazy"
+                width="640" height="400"
+              >
+              <div class="product-card__badge">
+                <span class="eyebrow" data-i18n="hyaluron.badge">Зволоження</span>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__name" data-i18n="hyaluron.name">Hyaluron5 Med</h3>
+              <p class="product-card__desc" data-i18n="hyaluron.desc">Революційний комплекс з 5 молекул гіалуронової кислоти різного розміру та термальною водою з Піренеїв.</p>
+              <div class="product-card__footer">
+                <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                  <span class="tag">Сироватка</span>
+                  <span class="tag">Крем</span>
+                  <span class="tag">Флюїд</span>
+                </div>
+                <a href="products/hyaluron5-med.html" class="btn btn--ghost btn--sm" data-i18n="products.view">Детальніше</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Intimo+ Med -->
+          <article class="product-card reveal reveal-d2" aria-label="Intimo+ Med product line">
+            <div class="product-card__img">
+              <img
+                src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=640&q=80&auto=format"
+                alt="Intimo+ Med — інтимна гігієна"
+                loading="lazy"
+                width="640" height="400"
+              >
+              <div class="product-card__badge">
+                <span class="eyebrow" data-i18n="intimo.badge">Інтимний догляд</span>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <h3 class="product-card__name" data-i18n="intimo.name">Intimo+ Med</h3>
+              <p class="product-card__desc" data-i18n="intimo.desc">Делікатний догляд для інтимної гігієни. Підтримує природний pH-баланс та мікрофлору.</p>
+              <div class="product-card__footer">
+                <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+                  <span class="tag">Protect</span>
+                  <span class="tag">Daily</span>
+                  <span class="tag">Deo</span>
+                </div>
+                <a href="products/intimo-med.html" class="btn btn--ghost btn--sm" data-i18n="products.view">Детальніше</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== BENTO FEATURE GRID ====== -->
+    <section class="section--muted section" aria-label="Brand features">
+      <div class="container">
+        <div class="bento">
+
+          <!-- Wide tile: science -->
+          <div class="bento-tile bento-7 bento-tall reveal" style="background: linear-gradient(135deg, var(--green-deep) 0%, #2C5C45 100%); color: #fff; display:flex; flex-direction:column; justify-content:flex-end; min-height:360px;">
+            <div style="flex:1; display:flex; align-items:center; justify-content:center; padding: 1rem 0;">
+              <svg width="140" height="140" viewBox="0 0 140 140" fill="none" aria-hidden="true" style="opacity:.18;">
+                <circle cx="70" cy="70" r="68" stroke="white" stroke-width="1"/>
+                <circle cx="70" cy="70" r="48" stroke="white" stroke-width="1"/>
+                <circle cx="70" cy="70" r="28" stroke="white" stroke-width="1"/>
+                <circle cx="70" cy="70" r="8" fill="white" opacity=".5"/>
+                <line x1="2" y1="70" x2="138" y2="70" stroke="white" stroke-width="1"/>
+                <line x1="70" y1="2" x2="70" y2="138" stroke="white" stroke-width="1"/>
+              </svg>
+            </div>
+            <h3 style="font-family:var(--font-serif);font-size:clamp(1.75rem,3vw,2.5rem);color:#fff;margin-bottom:.75rem;line-height:1.1;">
+              Наука та<br><em style="color:var(--green-sage);">природа</em>
+            </h3>
+            <p style="font-size:.875rem;color:rgba(255,255,255,.65);line-height:1.7;max-width:38ch;">
+              Кожна формула розробляється з використанням передових дерматологічних досліджень та природних активних компонентів.
+            </p>
+          </div>
+
+          <!-- Narrow tile: ISO cert -->
+          <div class="bento-tile bento-5 reveal reveal-d1" style="background:var(--gold-xlight); border:1px solid rgba(184,149,90,.2); display:flex; flex-direction:column; justify-content:space-between;">
+            <span class="eyebrow--gold eyebrow" style="align-self:flex-start;">
+              Сертифікація
+            </span>
+            <div>
+              <div style="font-family:var(--font-serif);font-size:3.5rem;color:var(--gold);line-height:1;margin-bottom:.5rem;letter-spacing:-0.04em;">ISO</div>
+              <div style="font-family:var(--font-serif);font-size:1.5rem;color:var(--green-deep);margin-bottom:.75rem;">GMP Certified</div>
+              <p style="font-size:.875rem;color:var(--text-muted);">Міжнародний стандарт виробництва фармацевтичних та косметичних продуктів</p>
+            </div>
+          </div>
+
+          <!-- Tile: 25 countries -->
+          <div class="bento-tile bento-4 reveal" style="background:var(--surface-sage);">
+            <span class="eyebrow" style="margin-bottom:1.5rem;align-self:flex-start;">Географія</span>
+            <div style="font-family:var(--font-serif);font-size:4rem;color:var(--green-deep);line-height:1;letter-spacing:-0.04em;">25<span style="color:var(--green-sage);">+</span></div>
+            <p style="font-size:.875rem;color:var(--text-muted);margin-top:.5rem;">країн, де представлена продукція Elfa Pharm</p>
+          </div>
+
+          <!-- Tile: Dermatologically tested -->
+          <div class="bento-tile bento-4 reveal reveal-d1" style="position:relative;overflow:visible;">
+            <span class="eyebrow" style="margin-bottom:1.5rem;display:block;">Безпека</span>
+            <h4 style="font-family:var(--font-serif);font-size:1.5rem;color:var(--green-deep);margin-bottom:.75rem;">Дерматологічно перевірено</h4>
+            <p style="font-size:.875rem;color:var(--text-muted);">Кожен продукт проходить клінічні випробування під контролем дерматологів</p>
+            <div style="position:absolute;bottom:1.5rem;right:1.5rem;width:3rem;height:3rem;border-radius:50%;background:var(--green-xlight);border:1.5px solid var(--green-light);display:flex;align-items:center;justify-content:center;color:var(--green-mid);">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 9.5l3.5 3.5 6.5-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+          </div>
+
+          <!-- Tile: Since 1997 -->
+          <div class="bento-tile bento-4 reveal reveal-d2">
+            <span class="eyebrow" style="margin-bottom:1.5rem;display:block;">Досвід</span>
+            <div style="font-family:var(--font-serif);font-size:4rem;color:var(--green-deep);line-height:1;letter-spacing:-0.04em;">28<span style="color:var(--green-sage);">р</span></div>
+            <p style="font-size:.875rem;color:var(--text-muted);margin-top:.5rem;">на ринку дерматологічної косметики з 1997 року</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== SKIN QUIZ CTA ====== -->
+    <section class="quiz-section" aria-label="Skin type quiz">
+      <div class="container">
+        <div class="quiz-inner">
+          <div style="display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center;">
+            <div>
+              <span class="eyebrow eyebrow--white reveal" data-i18n="quiz.eyebrow">Персональний підбір</span>
+              <h2 class="display-md reveal reveal-d1" style="color:#fff;margin:1.25rem 0 1rem;" data-i18n="quiz.title">Знайдіть ідеальний засіб</h2>
+              <p class="reveal reveal-d2" style="color:rgba(255,255,255,.65);font-size:1rem;max-width:46ch;line-height:1.7;" data-i18n="quiz.subtitle">
+                Пройдіть короткий тест — і ми порекомендуємо лінію, яка підходить саме вашому типу шкіри.
+              </p>
+
+              <!-- Quiz pills -->
+              <div class="reveal reveal-d3" style="display:flex;flex-wrap:wrap;gap:.625rem;margin-top:2rem;">
+                <span style="display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:9999px;padding:.5rem 1rem;font-size:.8125rem;color:rgba(255,255,255,.75);">
+                  <span style="width:.5rem;height:.5rem;border-radius:50%;background:#C2D9CB;display:inline-block;"></span>
+                  Суха шкіра / Dry skin
+                </span>
+                <span style="display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:9999px;padding:.5rem 1rem;font-size:.8125rem;color:rgba(255,255,255,.75);">
+                  <span style="width:.5rem;height:.5rem;border-radius:50%;background:#C2D9CB;display:inline-block;"></span>
+                  Жирна / Oily
+                </span>
+                <span style="display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:9999px;padding:.5rem 1rem;font-size:.8125rem;color:rgba(255,255,255,.75);">
+                  <span style="width:.5rem;height:.5rem;border-radius:50%;background:#C2D9CB;display:inline-block;"></span>
+                  Атопічна / Atopic
+                </span>
+                <span style="display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:9999px;padding:.5rem 1rem;font-size:.8125rem;color:rgba(255,255,255,.75);">
+                  <span style="width:.5rem;height:.5rem;border-radius:50%;background:#C2D9CB;display:inline-block;"></span>
+                  Комбінована / Combination
+                </span>
+              </div>
+            </div>
+            <div class="reveal reveal-d2" style="flex-shrink:0;">
+              <a href="skin-problems.html" class="btn btn--white btn--xl" data-i18n="quiz.cta">
+                Пройти тест
+                <span class="btn__icon" style="background:var(--green-xlight);" aria-hidden="true">
+                  <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="var(--green-deep)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== BLOG PREVIEW ====== -->
+    <section class="section" aria-label="Blog preview">
+      <div class="container">
+        <div class="section__header" style="flex-direction:row;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+          <div style="display:flex;flex-direction:column;gap:1rem;">
+            <span class="eyebrow reveal" data-i18n="blog.eyebrow">Блог</span>
+            <h2 class="display-md reveal reveal-d1" data-i18n="blog.title">Наука про красу</h2>
+          </div>
+          <a href="blog/index.html" class="btn btn--ghost reveal reveal-d2" data-i18n="blog.all">Всі статті</a>
+        </div>
+
+        <div class="grid-3" data-stagger="100">
+          <article class="blog-card reveal">
+            <div class="blog-card__img">
+              <img
+                src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab12?w=640&q=80&auto=format"
+                alt="Секрети гіалуронової кислоти"
+                loading="lazy"
+                width="640" height="360"
+              >
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="tag">Зволоження</span>
+                <time datetime="2022-01-19">19.01.2022</time>
+              </div>
+              <h3 class="blog-card__title">Секрети гіалуронової кислоти</h3>
+              <p class="blog-card__excerpt">Чому гіалуронова кислота вважається «королевою» косметичних компонентів і як правильно використовувати засоби з нею для максимального ефекту зволоження.</p>
+              <a href="blog/hyaluronic-acid.html" class="blog-card__link" data-i18n="blog.more">Читати далі →</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal reveal-d1">
+            <div class="blog-card__img">
+              <img
+                src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=640&q=80&auto=format"
+                alt="Догляд за атопічною шкірою"
+                loading="lazy"
+                width="640" height="360"
+              >
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="tag">Атопія</span>
+                <time datetime="2022-03-15">15.03.2022</time>
+              </div>
+              <h3 class="blog-card__title">Догляд за атопічною шкірою</h3>
+              <p class="blog-card__excerpt">Атопічний дерматит — хронічне запальне захворювання, що вражає 30–50% дітей і близько 5% дорослих. Розбираємо правильний щоденний догляд.</p>
+              <a href="blog/atopic-skin.html" class="blog-card__link" data-i18n="blog.more">Читати далі →</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal reveal-d2">
+            <div class="blog-card__img">
+              <img
+                src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=640&q=80&auto=format"
+                alt="pH-баланс шкіри"
+                loading="lazy"
+                width="640" height="360"
+              >
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="tag">Догляд</span>
+                <time datetime="2022-05-22">22.05.2022</time>
+              </div>
+              <h3 class="blog-card__title">pH-баланс шкіри: навіщо він важливий</h3>
+              <p class="blog-card__excerpt">pH шкіри — один із ключових показників її здоров'я. Дізнайтеся, як підтримувати оптимальний баланс та які засоби обирати.</p>
+              <a href="blog/index.html" class="blog-card__link" data-i18n="blog.more">Читати далі →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== ABOUT TEASER ====== -->
+    <section class="section--sage section" aria-label="About company">
+      <div class="container">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;">
+          <div>
+            <span class="eyebrow reveal" data-i18n="about.eyebrow">Про компанію</span>
+            <h2 class="display-md reveal reveal-d1" style="margin:1.25rem 0 1.5rem;" data-i18n="about.title">Понад 25 років інновацій</h2>
+            <p class="reveal reveal-d2" style="font-size:1rem;color:var(--text-muted);line-height:1.75;margin-bottom:1.25rem;" data-i18n="about.text1">
+              Заснована в 1997 році, Elfa Pharm сьогодні є міжнародним брендом, продукція якого представлена в 25 країнах світу.
+            </p>
+            <p class="reveal reveal-d3" style="font-size:1rem;color:var(--text-muted);line-height:1.75;margin-bottom:2.5rem;" data-i18n="about.text2">
+              Наша місія — забезпечити кожному доступ до ефективних, безпечних та науково обґрунтованих засобів догляду за шкірою.
+            </p>
+            <a href="about.html" class="btn btn--primary reveal reveal-d4" data-i18n="about.cta">
+              Дізнатися більше
+              <span class="btn__icon" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </a>
+          </div>
+          <div class="card-shell reveal reveal-d1">
+            <div class="card-inner" style="padding:2.5rem;display:flex;flex-direction:column;gap:1.5rem;">
+              <div style="display:flex;align-items:center;gap:1rem;padding-bottom:1.25rem;border-bottom:1px solid var(--border-light);">
+                <div style="width:3rem;height:3rem;border-radius:var(--radius-md);background:var(--green-xlight);border:1px solid var(--green-light);display:flex;align-items:center;justify-content:center;color:var(--green-mid);">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 2a6 6 0 0 1 6 6c0 3-2 5.5-6 8-4-2.5-6-5-6-8a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </div>
+                <div>
+                  <div style="font-family:var(--font-serif);font-size:1rem;color:var(--green-deep);">International Trophy for Quality</div>
+                  <div style="font-size:.75rem;color:var(--text-light);">Швейцарія, 2008</div>
+                </div>
+              </div>
+              <div style="display:flex;align-items:center;gap:1rem;padding-bottom:1.25rem;border-bottom:1px solid var(--border-light);">
+                <div style="width:3rem;height:3rem;border-radius:var(--radius-md);background:var(--gold-xlight);border:1px solid rgba(184,149,90,.2);display:flex;align-items:center;justify-content:center;color:var(--gold);">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 2l2.4 5.2 5.6.5-4.1 3.8 1.2 5.5L10 14.5l-5.1 2.5 1.2-5.5L2 7.7l5.6-.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+                </div>
+                <div>
+                  <div style="font-family:var(--font-serif);font-size:1rem;color:var(--green-deep);">Europe Quality Prize</div>
+                  <div style="font-size:.75rem;color:var(--text-light);">Іспанія, 2009</div>
+                </div>
+              </div>
+              <div style="display:flex;align-items:center;gap:1rem;">
+                <div style="width:3rem;height:3rem;border-radius:var(--radius-md);background:var(--green-xlight);border:1px solid var(--green-light);display:flex;align-items:center;justify-content:center;color:var(--green-mid);">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 4V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1" stroke="currentColor" stroke-width="1.5"/><path d="M7 10h6M7 13h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </div>
+                <div>
+                  <div style="font-family:var(--font-serif);font-size:1rem;color:var(--green-deep);">ISO GMP Certificate</div>
+                  <div style="font-size:.75rem;color:var(--text-light);">Косметичне виробництво</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <span class="footer__brand-name">Elfa Pharm</span>
+          <span class="footer__brand-tag" data-i18n="footer.tagline">Краса та здоров'я</span>
+          <p class="footer__desc" data-i18n="footer.desc">
+            Міжнародний бренд інноваційних фармацевтичних та косметичних засобів для дерматологічного догляду за шкірою.
+          </p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/ElfaPharmUA" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M12 2h-2a3 3 0 0 0-3 3v2H5v3h2v5h3v-5h2l1-3h-3V5a1 1 0 0 1 1-1h2V2z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="https://www.instagram.com/elfa.pharm.cosmetics" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3.5" stroke="currentColor" stroke-width="1.25"/><circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.25"/><circle cx="11.5" cy="4.5" r=".75" fill="currentColor"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer__col-title" data-i18n="footer.nav">Навігація</p>
+          <a href="index.html" class="footer__link" data-i18n="nav.home">Головна</a>
+          <a href="about.html" class="footer__link" data-i18n="nav.about">Про компанію</a>
+          <a href="skin-problems.html" class="footer__link" data-i18n="nav.problems">Проблеми шкіри</a>
+          <a href="components.html" class="footer__link" data-i18n="nav.catalog">Компоненти</a>
+          <a href="blog/index.html" class="footer__link" data-i18n="nav.blog">Блог</a>
+          <a href="contacts.html" class="footer__link" data-i18n="nav.contacts">Контакти</a>
+        </div>
+
+        <div>
+          <p class="footer__col-title" data-i18n="footer.products">Продукція</p>
+          <a href="products/atopi-med.html" class="footer__link">Atopi Med</a>
+          <a href="products/hyaluron5-med.html" class="footer__link">Hyaluron5 Med</a>
+          <a href="products/intimo-med.html" class="footer__link">Intimo+ Med</a>
+        </div>
+
+        <div>
+          <p class="footer__col-title" data-i18n="footer.contacts">Контакти</p>
+          <a href="tel:+380444514740" class="footer__link">+38 (044) 451 47 40</a>
+          <a href="mailto:info@elfapharm.com" class="footer__link">info@elfapharm.com</a>
+          <p class="footer__link" style="cursor:default;">Пн–Пт: 9:00–18:00</p>
+          <a href="contacts.html" class="footer__link" style="color:var(--green-sage);">Всі магазини →</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span data-i18n="footer.copyright">© 2026 Elfa Pharm. Усі права захищені.</span>
+        <div class="footer__legal">
+          <a href="#" class="footer__legal" data-i18n="footer.privacy">Політика конфіденційності</a>
+          <a href="#" class="footer__legal" data-i18n="footer.terms">Умови використання</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+      <path d="M8 12V4M8 4L4 8M8 4L12 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

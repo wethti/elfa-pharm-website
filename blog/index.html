@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Блог — Elfa Pharm</title>
+  <meta name="description" content="Блог Elfa Pharm: статті про догляд за шкірою, атопічний дерматит, гіалуронову кислоту та актуальні теми дерматологічної косметики.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <nav class="nav" role="navigation">
+    <div class="nav__inner">
+      <a href="../index.html" class="nav__logo">
+        <span class="nav__logo-name">Elfa Pharm</span>
+        <span class="nav__logo-sub" data-i18n="footer.tagline">Краса та здоров'я</span>
+      </a>
+      <div class="nav__links">
+        <a href="../index.html" class="nav__link" data-i18n="nav.home">Головна</a>
+        <a href="../about.html" class="nav__link" data-i18n="nav.about">Про компанію</a>
+        <a href="../index.html#products" class="nav__link" data-i18n="nav.products">Продукція</a>
+        <a href="../skin-problems.html" class="nav__link" data-i18n="nav.problems">Проблеми шкіри</a>
+        <a href="../components.html" class="nav__link" data-i18n="nav.catalog">Компоненти</a>
+        <a href="index.html" class="nav__link active" data-i18n="nav.blog">Блог</a>
+        <a href="../contacts.html" class="nav__link" data-i18n="nav.contacts">Контакти</a>
+      </div>
+      <div class="nav__actions">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="ua">UA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" role="dialog" aria-modal="true">
+    <a href="../index.html" class="mobile-menu__link" data-i18n="nav.home">Головна</a>
+    <a href="../about.html" class="mobile-menu__link" data-i18n="nav.about">Про компанію</a>
+    <a href="../index.html#products" class="mobile-menu__link" data-i18n="nav.products">Продукція</a>
+    <a href="../skin-problems.html" class="mobile-menu__link" data-i18n="nav.problems">Проблеми шкіри</a>
+    <a href="../components.html" class="mobile-menu__link" data-i18n="nav.catalog">Компоненти</a>
+    <a href="index.html" class="mobile-menu__link" data-i18n="nav.blog">Блог</a>
+    <a href="../contacts.html" class="mobile-menu__link" data-i18n="nav.contacts">Контакти</a>
+    <div class="mobile-menu__lang">
+      <button class="mobile-menu__lang-btn active" data-lang="ua">UA</button>
+      <button class="mobile-menu__lang-btn" data-lang="en">EN</button>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" aria-label="Blog hero">
+      <div class="page-hero__bg-circle" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow reveal" data-i18n="blog.page.eyebrow">Наш блог</span>
+        <h1 class="display-lg reveal reveal-d1" style="margin:1.25rem 0 1.5rem;max-width:20ch;" data-i18n="blog.page.title">Наука про красу та здоров'я шкіри</h1>
+        <p class="lead reveal reveal-d2" data-i18n="blog.page.subtitle">Статті, поради та дослідження від наших дерматологів.</p>
+      </div>
+    </section>
+
+    <!-- FEATURED ARTICLE -->
+    <section class="section" aria-label="Featured article">
+      <div class="container">
+        <div class="card-shell reveal" style="margin-bottom:3rem;">
+          <div class="card-inner" style="padding:0;display:grid;grid-template-columns:1fr 1fr;">
+            <div style="aspect-ratio:unset;overflow:hidden;">
+              <img
+                src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab12?w=800&q=85&auto=format"
+                alt="Секрети гіалуронової кислоти"
+                style="width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(0.32,.72,0,1);"
+                width="800" height="500"
+                onmouseover="this.style.transform='scale(1.04)'"
+                onmouseout="this.style.transform='scale(1)'"
+              >
+            </div>
+            <div style="padding:3rem;display:flex;flex-direction:column;gap:1rem;justify-content:center;">
+              <div style="display:flex;align-items:center;gap:.875rem;">
+                <span class="tag">Зволоження</span>
+                <span class="tag" style="background:var(--gold-xlight);color:var(--gold);border-color:rgba(184,149,90,.2);">Вибране</span>
+              </div>
+              <h2 style="font-family:var(--font-serif);font-size:clamp(1.5rem,2.5vw,2.25rem);color:var(--green-deep);line-height:1.15;">Секрети гіалуронової кислоти: чому одного компонента недостатньо</h2>
+              <p style="font-size:.9375rem;color:var(--text-muted);line-height:1.7;">Гіалуронова кислота — «королева» косметичних компонентів. Але чи знаєте ви, що вона буває різних розмірів і діє по-різному? Розбираємо науку зволоження разом із формулою Hyaluron5 Med.</p>
+              <div style="display:flex;align-items:center;gap:1rem;margin-top:auto;padding-top:1rem;border-top:1px solid var(--border-light);">
+                <time datetime="2022-01-19" style="font-size:.75rem;color:var(--text-light);">19 січня 2022</time>
+                <span style="width:3px;height:3px;border-radius:50%;background:var(--text-light);"></span>
+                <span style="font-size:.75rem;color:var(--text-light);">8 хвилин читання</span>
+              </div>
+              <a href="hyaluronic-acid.html" class="btn btn--primary" style="align-self:flex-start;margin-top:.5rem;">
+                Читати статтю
+                <span class="btn__icon" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ALL ARTICLES -->
+        <div class="grid-3" data-stagger="100">
+
+          <article class="blog-card reveal">
+            <div class="blog-card__img">
+              <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=640&q=80&auto=format" alt="Догляд за атопічною шкірою" loading="lazy" width="640" height="360">
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="tag">Атопія</span>
+                <time datetime="2022-03-15">15.03.2022</time>
+                <span>6 хв</span>
+              </div>
+              <h3 class="blog-card__title">Догляд за атопічною шкірою: повний посібник</h3>
+              <p class="blog-card__excerpt">Атопічний дерматит — хронічне запальне захворювання, що вражає 30–50% дітей і ~5% дорослих. Розбираємо симптоми, тригери та правильний щоденний догляд.</p>
+              <a href="atopic-skin.html" class="blog-card__link">Читати далі →</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal reveal-d1">
+            <div class="blog-card__img">
+              <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=640&q=80&auto=format" alt="pH-баланс шкіри" loading="lazy" width="640" height="360">
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="tag">Догляд</span>
+                <time datetime="2022-05-22">22.05.2022</time>
+                <span>5 хв</span>
+              </div>
+              <h3 class="blog-card__title">pH-баланс шкіри: навіщо він важливий</h3>
+              <p class="blog-card__excerpt">pH шкіри — ключовий показник її здоров'я. Від нього залежить мікробіом, захисний бар'єр і навіть те, як добре всмоктуються активні компоненти вашого крему.</p>
+              <a href="index.html" class="blog-card__link">Читати далі →</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal reveal-d2">
+            <div class="blog-card__img">
+              <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=640&q=80&auto=format" alt="Суха шкіра взимку" loading="lazy" width="640" height="360">
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="tag">Зима</span>
+                <time datetime="2021-11-10">10.11.2021</time>
+                <span>4 хв</span>
+              </div>
+              <h3 class="blog-card__title">Суха шкіра взимку: причини та рішення</h3>
+              <p class="blog-card__excerpt">Холодне повітря знадвору та сухе тепло вдома — головні вороги зволоженої шкіри взимку. Дізнайтеся, як скласти правильний зимовий ритуал догляду.</p>
+              <a href="index.html" class="blog-card__link">Читати далі →</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal">
+            <div class="blog-card__img">
+              <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=640&q=80&auto=format" alt="Сироватки: як і навіщо" loading="lazy" width="640" height="360">
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="tag">Сироватки</span>
+                <time datetime="2021-09-05">05.09.2021</time>
+                <span>5 хв</span>
+              </div>
+              <h3 class="blog-card__title">Сироватки: навіщо вони потрібні і як їх правильно використовувати</h3>
+              <p class="blog-card__excerpt">Сироватки — найбільш концентровані продукти в косметиці. Але багато хто плутає їх з тонером або кремом. Розбираємо різницю і правила нанесення.</p>
+              <a href="index.html" class="blog-card__link">Читати далі →</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal reveal-d1">
+            <div class="blog-card__img">
+              <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=640&q=80&auto=format" alt="Інтимна гігієна: міти та факти" loading="lazy" width="640" height="360">
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="tag">Інтимна гігієна</span>
+                <time datetime="2021-07-18">18.07.2021</time>
+                <span>6 хв</span>
+              </div>
+              <h3 class="blog-card__title">Інтимна гігієна: розвіюємо 5 поширених міфів</h3>
+              <p class="blog-card__excerpt">«Звичайне мило підійде», «чим більше мити — тим краще» — ці твердження небезпечні для здоров'я. Гінеколог Elfa Pharm відповідає на найпоширеніші запитання.</p>
+              <a href="index.html" class="blog-card__link">Читати далі →</a>
+            </div>
+          </article>
+
+          <article class="blog-card reveal reveal-d2">
+            <div class="blog-card__img">
+              <img src="https://images.unsplash.com/photo-1611080626919-7cf5a9dbab12?w=640&q=80&auto=format" alt="Догляд влітку" loading="lazy" width="640" height="360">
+            </div>
+            <div class="blog-card__body">
+              <div class="blog-card__meta">
+                <span class="tag">Літо</span>
+                <time datetime="2021-05-30">30.05.2021</time>
+                <span>4 хв</span>
+              </div>
+              <h3 class="blog-card__title">Догляд за шкірою влітку: топ-5 правил</h3>
+              <p class="blog-card__excerpt">Сонце, спека та підвищена вологість вимагають інших підходів до догляду. Дізнайтеся, як адаптувати ваш ритуал до літніх умов і захистити шкіру.</p>
+              <a href="index.html" class="blog-card__link">Читати далі →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER CTA -->
+    <section class="section--dark section" aria-label="Newsletter">
+      <div class="container">
+        <div style="max-width:600px;margin:0 auto;text-align:center;">
+          <span class="eyebrow eyebrow--white reveal">Підпишіться</span>
+          <h2 class="display-md reveal reveal-d1" style="color:#fff;margin:1.25rem 0 1rem;">Нові статті у вашій скриньці</h2>
+          <p class="reveal reveal-d2" style="color:rgba(255,255,255,.65);margin-bottom:2rem;">Отримуйте нові матеріали від наших дерматологів першими. Без спаму — тільки корисний контент.</p>
+          <form class="reveal reveal-d3" onsubmit="return false;" style="display:flex;gap:.75rem;max-width:460px;margin:0 auto;">
+            <input type="email" placeholder="your@email.com" aria-label="Ваш email" style="flex:1;padding:.875rem 1.25rem;border-radius:9999px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.08);color:#fff;font-family:var(--font-sans);font-size:.875rem;outline:none;" onfocus="this.style.borderColor='rgba(255,255,255,.4)'" onblur="this.style.borderColor='rgba(255,255,255,.15)'">
+            <button type="submit" class="btn btn--white btn--sm" style="flex-shrink:0;">Підписатися</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <span class="footer__brand-name">Elfa Pharm</span>
+          <span class="footer__brand-tag" data-i18n="footer.tagline">Краса та здоров'я</span>
+          <p class="footer__desc" data-i18n="footer.desc">Міжнародний бренд інноваційних фармацевтичних та косметичних засобів.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/ElfaPharmUA" class="social-link" aria-label="Facebook" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M12 2h-2a3 3 0 0 0-3 3v2H5v3h2v5h3v-5h2l1-3h-3V5a1 1 0 0 1 1-1h2V2z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/></svg></a>
+            <a href="https://www.instagram.com/elfa.pharm.cosmetics" class="social-link" aria-label="Instagram" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3.5" stroke="currentColor" stroke-width="1.25"/><circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.25"/><circle cx="11.5" cy="4.5" r=".75" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__col-title" data-i18n="footer.nav">Навігація</p>
+          <a href="../index.html" class="footer__link" data-i18n="nav.home">Головна</a>
+          <a href="../about.html" class="footer__link" data-i18n="nav.about">Про компанію</a>
+          <a href="index.html" class="footer__link" data-i18n="nav.blog">Блог</a>
+          <a href="../contacts.html" class="footer__link" data-i18n="nav.contacts">Контакти</a>
+        </div>
+        <div>
+          <p class="footer__col-title" data-i18n="footer.products">Продукція</p>
+          <a href="../products/atopi-med.html" class="footer__link">Atopi Med</a>
+          <a href="../products/hyaluron5-med.html" class="footer__link">Hyaluron5 Med</a>
+          <a href="../products/intimo-med.html" class="footer__link">Intimo+ Med</a>
+        </div>
+        <div>
+          <p class="footer__col-title" data-i18n="footer.contacts">Контакти</p>
+          <a href="tel:+380444514740" class="footer__link">+38 (044) 451 47 40</a>
+          <a href="mailto:info@elfapharm.com" class="footer__link">info@elfapharm.com</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span data-i18n="footer.copyright">© 2026 Elfa Pharm. Усі права захищені.</span>
+        <div class="footer__legal">
+          <a href="#" data-i18n="footer.privacy">Політика конфіденційності</a>
+          <a href="#" data-i18n="footer.terms">Умови використання</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 12V4M8 4L4 8M8 4L12 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <script src="../js/main.js"></script>
+</body>
+</html>

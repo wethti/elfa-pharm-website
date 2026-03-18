@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Про компанію — Elfa Pharm</title>
+  <meta name="description" content="Elfa Pharm — міжнародний бренд дерматологічної косметики. Заснована в 1997 році, сьогодні представлена в 25 країнах. ISO GMP, міжнародні нагороди.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <nav class="nav" role="navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-name">Elfa Pharm</span>
+        <span class="nav__logo-sub" data-i18n="footer.tagline">Краса та здоров'я</span>
+      </a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">Головна</a>
+        <a href="about.html" class="nav__link active" data-i18n="nav.about">Про компанію</a>
+        <a href="index.html#products" class="nav__link" data-i18n="nav.products">Продукція</a>
+        <a href="skin-problems.html" class="nav__link" data-i18n="nav.problems">Проблеми шкіри</a>
+        <a href="components.html" class="nav__link" data-i18n="nav.catalog">Компоненти</a>
+        <a href="blog/index.html" class="nav__link" data-i18n="nav.blog">Блог</a>
+        <a href="contacts.html" class="nav__link" data-i18n="nav.contacts">Контакти</a>
+      </div>
+      <div class="nav__actions">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="ua">UA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" role="dialog" aria-modal="true">
+    <a href="index.html" class="mobile-menu__link" data-i18n="nav.home">Головна</a>
+    <a href="about.html" class="mobile-menu__link" data-i18n="nav.about">Про компанію</a>
+    <a href="index.html#products" class="mobile-menu__link" data-i18n="nav.products">Продукція</a>
+    <a href="skin-problems.html" class="mobile-menu__link" data-i18n="nav.problems">Проблеми шкіри</a>
+    <a href="components.html" class="mobile-menu__link" data-i18n="nav.catalog">Компоненти</a>
+    <a href="blog/index.html" class="mobile-menu__link" data-i18n="nav.blog">Блог</a>
+    <a href="contacts.html" class="mobile-menu__link" data-i18n="nav.contacts">Контакти</a>
+    <div class="mobile-menu__lang">
+      <button class="mobile-menu__lang-btn active" data-lang="ua">UA</button>
+      <button class="mobile-menu__lang-btn" data-lang="en">EN</button>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" aria-label="About hero">
+      <div class="page-hero__bg-circle" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow reveal" data-i18n="about.page.eyebrow">Наша компанія</span>
+        <h1 class="display-lg reveal reveal-d1" style="margin:1.25rem 0 1.5rem;max-width:18ch;" data-i18n="about.page.title">
+          Elfa Pharm — там, де наука зустрічається з красою
+        </h1>
+        <p class="lead reveal reveal-d2" data-i18n="about.page.subtitle">
+          Міжнародний бренд з понад 25-річним досвідом у сфері дерматологічної косметики.
+        </p>
+      </div>
+    </section>
+
+    <!-- MISSION -->
+    <section class="section" aria-label="Mission">
+      <div class="container">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:center;">
+          <div>
+            <span class="eyebrow reveal" data-i18n="about.mission.eyebrow">Наша місія</span>
+            <h2 class="display-md reveal reveal-d1" style="margin:1.25rem 0 1.5rem;" data-i18n="about.mission.title">Ефективний та комфортний догляд за шкірою</h2>
+            <p class="reveal reveal-d2" style="font-size:1.0625rem;color:var(--text-muted);line-height:1.75;margin-bottom:1.25rem;" data-i18n="about.mission.text1">
+              Ми вважаємо, що краса бере початок зі здоров'я. Тому кожен наш продукт розробляється на перетині фармакології та косметології — з ретельно підібраними активними компонентами та передовими технологіями виробництва.
+            </p>
+            <p class="reveal reveal-d3" style="font-size:1.0625rem;color:var(--text-muted);line-height:1.75;" data-i18n="about.mission.text2">
+              Сувора дерматологічна перевірка та міжнародні сертифікати якості гарантують, що кожен засіб Elfa Pharm забезпечує максимально ефективний та безпечний догляд.
+            </p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:1rem;">
+            <div class="feature-card reveal">
+              <div class="feature-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 3a6 6 0 0 1 6 6c0 3.5-2.5 6.5-6 9-3.5-2.5-6-5.5-6-9a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="11" cy="9" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+              </div>
+              <div>
+                <h4 class="feature-card__title">Якість без компромісів</h4>
+                <p class="feature-card__text">Кожен інгредієнт проходить ретельну перевірку. Жодних шкідливих добавок, жодних компромісів із безпекою.</p>
+              </div>
+            </div>
+            <div class="feature-card reveal reveal-d1">
+              <div class="feature-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M5 11h12M11 5v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="11" cy="11" r="9" stroke="currentColor" stroke-width="1.5"/></svg>
+              </div>
+              <div>
+                <h4 class="feature-card__title">Наукова основа</h4>
+                <p class="feature-card__text">Формули розробляються на основі клінічних досліджень та актуальних даних дерматологічної науки.</p>
+              </div>
+            </div>
+            <div class="feature-card reveal reveal-d2">
+              <div class="feature-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 11h16M11 3l8 8-8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h4 class="feature-card__title">Глобальна присутність</h4>
+                <p class="feature-card__text">Продукція Elfa Pharm доступна в 25 країнах Європи, СНД та Близького Сходу.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPANY HISTORY TIMELINE -->
+    <section class="section--muted section" aria-label="Company history">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow" data-i18n="about.history.eyebrow">Наша історія</span>
+          <h2 class="display-md" data-i18n="about.history.title">Від локального виробника до міжнародного бренду</h2>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;">
+          <div class="timeline reveal">
+            <div class="timeline-item">
+              <div class="timeline-item__dot"></div>
+              <div>
+                <div class="timeline-item__year">1997</div>
+                <h4 class="timeline-item__title">Заснування компанії</h4>
+                <p class="timeline-item__text">ЗАТ «Ельфа» розпочинає діяльність на ринку косметичної продукції України, займаючись дистрибуцією та продажем.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-item__dot"></div>
+              <div>
+                <div class="timeline-item__year">2003</div>
+                <h4 class="timeline-item__title">Власне виробництво</h4>
+                <p class="timeline-item__text">Компанія розвиває власні виробничі потужності та починає розробку унікальних рецептур косметичних засобів.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-item__dot"></div>
+              <div>
+                <div class="timeline-item__year">2008</div>
+                <h4 class="timeline-item__title">Народження бренду Elfa Pharm</h4>
+                <p class="timeline-item__text">Виведено на ринок власну лінію під брендом Elfa Pharm — лінія «Репейна» для боротьби з випаданням волосся. Перший експорт до країн СНД та ЄС.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-item__dot"></div>
+              <div>
+                <div class="timeline-item__year">2008–2009</div>
+                <h4 class="timeline-item__title">Міжнародне визнання</h4>
+                <p class="timeline-item__text">Отримання International Trophy For Quality (Швейцарія, 2008) та Europe Quality Prize (Іспанія, 2009).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline reveal reveal-d1">
+            <div class="timeline-item">
+              <div class="timeline-item__dot"></div>
+              <div>
+                <div class="timeline-item__year">2012</div>
+                <h4 class="timeline-item__title">Сертифікат ISO GMP</h4>
+                <p class="timeline-item__text">Компанія отримує міжнародний сертифікат ISO GMP у галузі косметичного виробництва, підтверджуючи найвищий рівень якості.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-item__dot"></div>
+              <div>
+                <div class="timeline-item__year">2016</div>
+                <h4 class="timeline-item__title">Запуск лінії Atopi Med</h4>
+                <p class="timeline-item__text">Спеціалізована лінія для атопічної шкіри стає флагманським продуктом бренду та отримує високу оцінку дерматологів.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-item__dot"></div>
+              <div>
+                <div class="timeline-item__year">2019</div>
+                <h4 class="timeline-item__title">Hyaluron5 Med та Intimo+ Med</h4>
+                <p class="timeline-item__text">Розширення портфеля двома інноваційними лініями: революційним комплексом гіалуронової кислоти та серією для інтимної гігієни.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-item__dot"></div>
+              <div>
+                <div class="timeline-item__year">Сьогодні</div>
+                <h4 class="timeline-item__title">25+ країн, 15 ліній</h4>
+                <p class="timeline-item__text">Elfa Pharm продовжує розширення — нові ринки, нові формули, нові дослідження. Незмінна основа: наука, природа, здоров'я.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUES -->
+    <section class="section" aria-label="Our values">
+      <div class="container">
+        <div class="section__header section__header--center reveal">
+          <span class="eyebrow" data-i18n="about.values.eyebrow">Наші цінності</span>
+          <h2 class="display-md" data-i18n="about.values.title">Чому обирають Elfa Pharm</h2>
+        </div>
+
+        <div class="grid-3" data-stagger="80">
+          <div class="feature-card reveal" style="text-align:center;align-items:center;">
+            <div class="feature-card__icon" style="align-self:center;" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 2l2.7 5.9L20 9l-4.5 4.4 1.1 6.3L11 17l-5.6 2.7 1.1-6.3L2 9l6.3-.9L11 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="feature-card__title" style="text-align:center;">Ефективність</h3>
+            <p class="feature-card__text" style="text-align:center;">Клінічно доведена ефективність: 97% жінок відзначають відновлення сяяння шкіри після 28 днів застосування Hyaluron5 Med.</p>
+          </div>
+          <div class="feature-card reveal reveal-d1" style="text-align:center;align-items:center;">
+            <div class="feature-card__icon" style="align-self:center;" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 3a8 8 0 1 0 0 16A8 8 0 0 0 11 3z" stroke="currentColor" stroke-width="1.5"/><path d="M11 7v4l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="feature-card__title" style="text-align:center;">Безпека</h3>
+            <p class="feature-card__text" style="text-align:center;">Гіпоалергенні, дерматологічно протестовані формули без парабенів, штучних барвників та шкідливих добавок.</p>
+          </div>
+          <div class="feature-card reveal reveal-d2" style="text-align:center;align-items:center;">
+            <div class="feature-card__icon" style="align-self:center;" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M3 12l4 4L19 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="feature-card__title" style="text-align:center;">Природні компоненти</h3>
+            <p class="feature-card__text" style="text-align:center;">Термальна вода з Піренеїв, олія ши, оливкова олія, гіалуронова кислота — тільки найкраще від природи.</p>
+          </div>
+          <div class="feature-card reveal reveal-d1" style="text-align:center;align-items:center;">
+            <div class="feature-card__icon" style="align-self:center;" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect x="3" y="4" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M7 8h8M7 12h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="feature-card__title" style="text-align:center;">Наукова база</h3>
+            <p class="feature-card__text" style="text-align:center;">Кожна формула — результат досліджень дерматологів та фармацевтів. Не мода, а перевірена наука.</p>
+          </div>
+          <div class="feature-card reveal reveal-d2" style="text-align:center;align-items:center;">
+            <div class="feature-card__icon" style="align-self:center;" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="currentColor" stroke-width="1.5"/><path d="M11 7v4l-3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="feature-card__title" style="text-align:center;">Довготривалий ефект</h3>
+            <p class="feature-card__text" style="text-align:center;">Засоби Atopi Med забезпечують тривале зволоження протягом 3–5 годин, накопичувальний ефект за 2–3 тижні.</p>
+          </div>
+          <div class="feature-card reveal reveal-d3" style="text-align:center;align-items:center;">
+            <div class="feature-card__icon" style="align-self:center;" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M11 3c4.4 0 8 3.6 8 8s-3.6 8-8 8-8-3.6-8-8 3.6-8 8-8" stroke="currentColor" stroke-width="1.5"/><path d="M7 11l2.5 2.5L16 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="feature-card__title" style="text-align:center;">Міжнародна сертифікація</h3>
+            <p class="feature-card__text" style="text-align:center;">ISO GMP та численні міжнародні нагороди підтверджують незмінно високий стандарт якості нашої продукції.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AWARDS -->
+    <section class="section--sage section" aria-label="Awards and certificates">
+      <div class="container">
+        <div class="section__header section__header--center reveal">
+          <span class="eyebrow eyebrow--gold" data-i18n="about.certs.eyebrow">Визнання</span>
+          <h2 class="display-md" data-i18n="about.certs.title">Нагороди та сертифікати</h2>
+        </div>
+
+        <div class="grid-2" data-stagger="80">
+          <div class="award-card reveal">
+            <div class="award-card__icon" aria-hidden="true">🏆</div>
+            <div>
+              <div class="award-card__name">International Trophy For Quality</div>
+              <div class="award-card__year">Швейцарія, 2008 · Женевська асоціація якості</div>
+            </div>
+          </div>
+          <div class="award-card reveal reveal-d1">
+            <div class="award-card__icon" aria-hidden="true">🥇</div>
+            <div>
+              <div class="award-card__name">Europe Quality Prize</div>
+              <div class="award-card__year">Іспанія, 2009 · Europea Business Assembly</div>
+            </div>
+          </div>
+          <div class="award-card reveal reveal-d2">
+            <div class="award-card__icon" aria-hidden="true">📋</div>
+            <div>
+              <div class="award-card__name">ISO GMP Certificate</div>
+              <div class="award-card__year">Міжнародний стандарт косметичного виробництва</div>
+            </div>
+          </div>
+          <div class="award-card reveal reveal-d3">
+            <div class="award-card__icon" aria-hidden="true">🌍</div>
+            <div>
+              <div class="award-card__name">Export Leader Award</div>
+              <div class="award-card__year">Присутність у 25+ країнах, починаючи з 2008 року</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS FINAL -->
+    <section class="quiz-section" aria-label="Company stats">
+      <div class="container">
+        <div class="quiz-inner">
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;text-align:center;">
+            <div class="reveal">
+              <div style="font-family:var(--font-serif);font-size:3.5rem;color:#fff;line-height:1;letter-spacing:-0.04em;margin-bottom:.5rem;">
+                <span class="counter" data-target="28" data-suffix="">28</span>
+              </div>
+              <div style="font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--green-sage);">Роки досвіду</div>
+            </div>
+            <div class="reveal reveal-d1">
+              <div style="font-family:var(--font-serif);font-size:3.5rem;color:#fff;line-height:1;letter-spacing:-0.04em;margin-bottom:.5rem;">
+                <span class="counter" data-target="25" data-suffix="+">25+</span>
+              </div>
+              <div style="font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--green-sage);">Країн</div>
+            </div>
+            <div class="reveal reveal-d2">
+              <div style="font-family:var(--font-serif);font-size:3.5rem;color:#fff;line-height:1;letter-spacing:-0.04em;margin-bottom:.5rem;">
+                <span class="counter" data-target="15" data-suffix="">15</span>
+              </div>
+              <div style="font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--green-sage);">Ліній продукції</div>
+            </div>
+            <div class="reveal reveal-d3">
+              <div style="font-family:var(--font-serif);font-size:3.5rem;color:#fff;line-height:1;letter-spacing:-0.04em;margin-bottom:.5rem;">
+                <span class="counter" data-target="97" data-suffix="%">97%</span>
+              </div>
+              <div style="font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--green-sage);">Задоволених клієнтів</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <span class="footer__brand-name">Elfa Pharm</span>
+          <span class="footer__brand-tag" data-i18n="footer.tagline">Краса та здоров'я</span>
+          <p class="footer__desc" data-i18n="footer.desc">Міжнародний бренд інноваційних фармацевтичних та косметичних засобів для дерматологічного догляду за шкірою.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/ElfaPharmUA" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M12 2h-2a3 3 0 0 0-3 3v2H5v3h2v5h3v-5h2l1-3h-3V5a1 1 0 0 1 1-1h2V2z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="https://www.instagram.com/elfa.pharm.cosmetics" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3.5" stroke="currentColor" stroke-width="1.25"/><circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.25"/><circle cx="11.5" cy="4.5" r=".75" fill="currentColor"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__col-title" data-i18n="footer.nav">Навігація</p>
+          <a href="index.html" class="footer__link" data-i18n="nav.home">Головна</a>
+          <a href="about.html" class="footer__link" data-i18n="nav.about">Про компанію</a>
+          <a href="skin-problems.html" class="footer__link" data-i18n="nav.problems">Проблеми шкіри</a>
+          <a href="components.html" class="footer__link" data-i18n="nav.catalog">Компоненти</a>
+          <a href="blog/index.html" class="footer__link" data-i18n="nav.blog">Блог</a>
+          <a href="contacts.html" class="footer__link" data-i18n="nav.contacts">Контакти</a>
+        </div>
+        <div>
+          <p class="footer__col-title" data-i18n="footer.products">Продукція</p>
+          <a href="products/atopi-med.html" class="footer__link">Atopi Med</a>
+          <a href="products/hyaluron5-med.html" class="footer__link">Hyaluron5 Med</a>
+          <a href="products/intimo-med.html" class="footer__link">Intimo+ Med</a>
+        </div>
+        <div>
+          <p class="footer__col-title" data-i18n="footer.contacts">Контакти</p>
+          <a href="tel:+380444514740" class="footer__link">+38 (044) 451 47 40</a>
+          <a href="mailto:info@elfapharm.com" class="footer__link">info@elfapharm.com</a>
+          <p class="footer__link" style="cursor:default;">Пн–Пт: 9:00–18:00</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span data-i18n="footer.copyright">© 2026 Elfa Pharm. Усі права захищені.</span>
+        <div class="footer__legal">
+          <a href="#" data-i18n="footer.privacy">Політика конфіденційності</a>
+          <a href="#" data-i18n="footer.terms">Умови використання</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 12V4M8 4L4 8M8 4L12 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <script src="js/main.js"></script>
+</body>
+</html>

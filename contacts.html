@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти — Elfa Pharm</title>
+  <meta name="description" content="Зв'яжіться з Elfa Pharm. Телефон: +38 (044) 451 47 40. Email: info@elfapharm.com. Знайдіть найближчу аптеку або магазин у вашому місті.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <nav class="nav" role="navigation">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <span class="nav__logo-name">Elfa Pharm</span>
+        <span class="nav__logo-sub" data-i18n="footer.tagline">Краса та здоров'я</span>
+      </a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link" data-i18n="nav.home">Головна</a>
+        <a href="about.html" class="nav__link" data-i18n="nav.about">Про компанію</a>
+        <a href="index.html#products" class="nav__link" data-i18n="nav.products">Продукція</a>
+        <a href="skin-problems.html" class="nav__link" data-i18n="nav.problems">Проблеми шкіри</a>
+        <a href="components.html" class="nav__link" data-i18n="nav.catalog">Компоненти</a>
+        <a href="blog/index.html" class="nav__link" data-i18n="nav.blog">Блог</a>
+        <a href="contacts.html" class="nav__link active" data-i18n="nav.contacts">Контакти</a>
+      </div>
+      <div class="nav__actions">
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="ua">UA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" role="dialog" aria-modal="true">
+    <a href="index.html" class="mobile-menu__link" data-i18n="nav.home">Головна</a>
+    <a href="about.html" class="mobile-menu__link" data-i18n="nav.about">Про компанію</a>
+    <a href="index.html#products" class="mobile-menu__link" data-i18n="nav.products">Продукція</a>
+    <a href="skin-problems.html" class="mobile-menu__link" data-i18n="nav.problems">Проблеми шкіри</a>
+    <a href="components.html" class="mobile-menu__link" data-i18n="nav.catalog">Компоненти</a>
+    <a href="blog/index.html" class="mobile-menu__link" data-i18n="nav.blog">Блог</a>
+    <a href="contacts.html" class="mobile-menu__link" data-i18n="nav.contacts">Контакти</a>
+    <div class="mobile-menu__lang">
+      <button class="mobile-menu__lang-btn active" data-lang="ua">UA</button>
+      <button class="mobile-menu__lang-btn" data-lang="en">EN</button>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" aria-label="Contacts hero">
+      <div class="page-hero__bg-circle" aria-hidden="true"></div>
+      <div class="container">
+        <span class="eyebrow reveal" data-i18n="contacts.page.eyebrow">Зв'яжіться з нами</span>
+        <h1 class="display-lg reveal reveal-d1" style="margin:1.25rem 0 1.5rem;max-width:18ch;" data-i18n="contacts.page.title">Ми завжди готові допомогти</h1>
+        <p class="lead reveal reveal-d2" data-i18n="contacts.page.subtitle">Наша команда готова відповісти на будь-які запитання.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT CARDS -->
+    <section class="section" aria-label="Contact information">
+      <div class="container">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;">
+
+          <div class="contact-info-card reveal">
+            <div class="contact-row">
+              <div class="contact-row__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 5a2 2 0 0 1 2-2h1.93a1 1 0 0 1 .981.804l.757 3.783a1 1 0 0 1-.28.949l-1.228 1.228a11.042 11.042 0 0 0 4.514 4.514l1.228-1.228a1 1 0 0 1 .949-.28l3.783.757A1 1 0 0 1 18 14.07V16a2 2 0 0 1-2 2H15C7.268 18 2 12.732 2 5V3a2 2 0 0 1 2-2h1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <div class="contact-row__label" data-i18n="contacts.phone.label">Телефон</div>
+                <a href="tel:+380444514740" class="contact-row__value">+38 (044) 451 47 40</a>
+                <div class="contact-row__sub" data-i18n="contacts.hours.value">Пн–Пт, 9:00–18:00</div>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M2 6l8 5 8-5M2 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <div class="contact-row__label" data-i18n="contacts.email.label">Електронна пошта</div>
+                <a href="mailto:info@elfapharm.com" class="contact-row__value">info@elfapharm.com</a>
+                <div class="contact-row__sub">Відповідаємо протягом 24 годин</div>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M10 6v4l3 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <div class="contact-row__label" data-i18n="contacts.hours.label">Робочі години</div>
+                <div class="contact-row__value" data-i18n="contacts.hours.value">Пн–Пт, 9:00–18:00</div>
+                <div class="contact-row__sub">Київський час (EET/EEST)</div>
+              </div>
+            </div>
+
+            <div style="border-top:1px solid var(--border-light);padding-top:1.5rem;">
+              <div class="contact-row__label" style="margin-bottom:.875rem;">Соціальні мережі</div>
+              <div style="display:flex;gap:.75rem;">
+                <a href="https://www.facebook.com/ElfaPharmUA" class="social-link" aria-label="Facebook" target="_blank" rel="noopener" style="background:var(--green-xlight);border-color:var(--green-light);color:var(--green-mid);">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M12 2h-2a3 3 0 0 0-3 3v2H5v3h2v5h3v-5h2l1-3h-3V5a1 1 0 0 1 1-1h2V2z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/></svg>
+                </a>
+                <a href="https://www.instagram.com/elfa.pharm.cosmetics" class="social-link" aria-label="Instagram" target="_blank" rel="noopener" style="background:var(--green-xlight);border-color:var(--green-light);color:var(--green-mid);">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3.5" stroke="currentColor" stroke-width="1.25"/><circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.25"/><circle cx="11.5" cy="4.5" r=".75" fill="currentColor"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Online Shopping -->
+          <div class="reveal reveal-d1">
+            <span class="eyebrow" data-i18n="contacts.online.eyebrow" style="margin-bottom:1.5rem;display:inline-flex;">Онлайн замовлення</span>
+            <h2 class="display-sm" style="margin:1.25rem 0 2rem;" data-i18n="contacts.online.title">Придбайте онлайн</h2>
+
+            <div style="display:flex;flex-direction:column;gap:1rem;">
+              <a href="https://elfashop.ua" target="_blank" rel="noopener" class="award-card" style="text-decoration:none;">
+                <div class="award-card__icon" aria-hidden="true">🛒</div>
+                <div>
+                  <div class="award-card__name">Elfashop.ua</div>
+                  <div class="award-card__year">Офіційний інтернет-магазин · 9:00–20:00 щодня</div>
+                </div>
+              </a>
+              <a href="https://makeup.com.ua" target="_blank" rel="noopener" class="award-card" style="text-decoration:none;">
+                <div class="award-card__icon" aria-hidden="true">💄</div>
+                <div>
+                  <div class="award-card__name">Make Up</div>
+                  <div class="award-card__year">makeup.com.ua · Широкий асортимент косметики</div>
+                </div>
+              </a>
+              <a href="https://tabletki.ua" target="_blank" rel="noopener" class="award-card" style="text-decoration:none;">
+                <div class="award-card__icon" aria-hidden="true">💊</div>
+                <div>
+                  <div class="award-card__name">Tabletki.ua</div>
+                  <div class="award-card__year">Аптечна платформа · Пошук у вашій аптеці</div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORE LOCATIONS -->
+    <section class="section--muted section" aria-label="Store locations">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow" data-i18n="contacts.where.eyebrow">Де нас знайти</span>
+          <h2 class="display-md" data-i18n="contacts.where.title">Аптеки та магазини</h2>
+          <p class="lead" data-i18n="contacts.where.subtitle">Продукція Elfa Pharm доступна в аптеках та магазинах по всій Україні.</p>
+        </div>
+
+        <!-- Kyiv -->
+        <div style="margin-bottom:3rem;">
+          <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem;">
+            <span style="font-size:.625rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--green-sage);">Київ</span>
+            <div style="flex:1;height:1px;background:var(--border);"></div>
+          </div>
+          <div class="store-grid" data-stagger="50">
+            <div class="store-item reveal">
+              <span class="store-item__city">Київ — Центр</span>
+              <span class="store-item__address">Бесарабська площа</span>
+              <span class="store-item__hours">10:00 – 20:00</span>
+            </div>
+            <div class="store-item reveal reveal-d1">
+              <span class="store-item__city">Київ</span>
+              <span class="store-item__address">вул. Декабристів</span>
+              <span class="store-item__hours">10:00 – 21:00</span>
+            </div>
+            <div class="store-item reveal reveal-d2">
+              <span class="store-item__city">Київ</span>
+              <span class="store-item__address">вул. Сім'ї Сосніних</span>
+              <span class="store-item__hours">10:00 – 20:00</span>
+            </div>
+            <div class="store-item reveal reveal-d3">
+              <span class="store-item__city">Київ</span>
+              <span class="store-item__address">вул. Академіка Корольова</span>
+              <span class="store-item__hours">10:00 – 20:00</span>
+            </div>
+            <div class="store-item reveal reveal-d4">
+              <span class="store-item__city">Київ</span>
+              <span class="store-item__address">Броварський проспект</span>
+              <span class="store-item__hours">10:00 – 22:00</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Other cities -->
+        <div>
+          <div style="display:flex;align-items:center;gap:.75rem;margin-bottom:1.5rem;">
+            <span style="font-size:.625rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--green-sage);">Інші міста</span>
+            <div style="flex:1;height:1px;background:var(--border);"></div>
+          </div>
+          <div class="store-grid" data-stagger="40">
+            <div class="store-item reveal"><span class="store-item__city">Одеса</span><span class="store-item__address">Торговий центр Сіті</span><span class="store-item__hours">10:00 – 21:00</span></div>
+            <div class="store-item reveal reveal-d1"><span class="store-item__city">Одеса</span><span class="store-item__address">вул. Дерибасівська</span><span class="store-item__hours">10:00 – 20:00</span></div>
+            <div class="store-item reveal reveal-d2"><span class="store-item__city">Хмельницький</span><span class="store-item__address">проспект Незалежності</span><span class="store-item__hours">10:00 – 20:00</span></div>
+            <div class="store-item reveal reveal-d3"><span class="store-item__city">Суми</span><span class="store-item__address">вул. Соборна</span><span class="store-item__hours">10:00 – 19:00</span></div>
+            <div class="store-item reveal reveal-d4"><span class="store-item__city">Буча</span><span class="store-item__address">вул. Вокзальна</span><span class="store-item__hours">10:00 – 20:00</span></div>
+            <div class="store-item reveal"><span class="store-item__city">Ніжин</span><span class="store-item__address">Центральний ринок</span><span class="store-item__hours">9:00 – 18:00</span></div>
+            <div class="store-item reveal reveal-d1"><span class="store-item__city">Ірпінь</span><span class="store-item__address">вул. Університетська</span><span class="store-item__hours">10:00 – 20:00</span></div>
+            <div class="store-item reveal reveal-d2"><span class="store-item__city">Бориспіль</span><span class="store-item__address">вул. Головатого</span><span class="store-item__hours">10:00 – 20:00</span></div>
+            <div class="store-item reveal reveal-d3"><span class="store-item__city">Вишневе</span><span class="store-item__address">вул. Київська</span><span class="store-item__hours">10:00 – 20:00</span></div>
+            <div class="store-item reveal reveal-d4"><span class="store-item__city">Чернігів</span><span class="store-item__address">вул. Шевченка</span><span class="store-item__hours">10:00 – 19:00</span></div>
+            <div class="store-item reveal"><span class="store-item__city">Коростень</span><span class="store-item__address">вул. Грушевського</span><span class="store-item__hours">9:00 – 18:00</span></div>
+            <div class="store-item reveal reveal-d1"><span class="store-item__city">Біла Церква</span><span class="store-item__address">Соборна площа</span><span class="store-item__hours">10:00 – 20:00</span></div>
+            <div class="store-item reveal reveal-d2"><span class="store-item__city">Умань</span><span class="store-item__address">вул. Садова</span><span class="store-item__hours">9:00 – 18:00</span></div>
+            <div class="store-item reveal reveal-d3"><span class="store-item__city">Малин</span><span class="store-item__address">вул. Незалежності</span><span class="store-item__hours">9:00 – 17:00</span></div>
+            <div class="store-item reveal reveal-d4"><span class="store-item__city">Житомир</span><span class="store-item__address">вул. Велика Бердичівська</span><span class="store-item__hours">10:00 – 20:00</span></div>
+            <div class="store-item reveal"><span class="store-item__city">Чоповичі</span><span class="store-item__address">вул. Центральна</span><span class="store-item__hours">9:00 – 17:00</span></div>
+          </div>
+        </div>
+
+        <div class="reveal" style="margin-top:3rem;padding:2rem;background:var(--surface);border-radius:var(--radius-xl);border:1px solid var(--border-light);text-align:center;">
+          <p style="font-size:.9375rem;color:var(--text-muted);margin-bottom:1.25rem;">Не знайшли своє місто? Продукція Elfa Pharm також доступна в провідних аптечних мережах по всій Україні.</p>
+          <a href="tel:+380444514740" class="btn btn--primary">Дізнатися у нас за телефоном</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <span class="footer__brand-name">Elfa Pharm</span>
+          <span class="footer__brand-tag" data-i18n="footer.tagline">Краса та здоров'я</span>
+          <p class="footer__desc" data-i18n="footer.desc">Міжнародний бренд інноваційних фармацевтичних та косметичних засобів.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/ElfaPharmUA" class="social-link" aria-label="Facebook" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M12 2h-2a3 3 0 0 0-3 3v2H5v3h2v5h3v-5h2l1-3h-3V5a1 1 0 0 1 1-1h2V2z" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/></svg></a>
+            <a href="https://www.instagram.com/elfa.pharm.cosmetics" class="social-link" aria-label="Instagram" target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3.5" stroke="currentColor" stroke-width="1.25"/><circle cx="8" cy="8" r="2.5" stroke="currentColor" stroke-width="1.25"/><circle cx="11.5" cy="4.5" r=".75" fill="currentColor"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__col-title" data-i18n="footer.nav">Навігація</p>
+          <a href="index.html" class="footer__link" data-i18n="nav.home">Головна</a>
+          <a href="about.html" class="footer__link" data-i18n="nav.about">Про компанію</a>
+          <a href="blog/index.html" class="footer__link" data-i18n="nav.blog">Блог</a>
+          <a href="contacts.html" class="footer__link" data-i18n="nav.contacts">Контакти</a>
+        </div>
+        <div>
+          <p class="footer__col-title" data-i18n="footer.products">Продукція</p>
+          <a href="products/atopi-med.html" class="footer__link">Atopi Med</a>
+          <a href="products/hyaluron5-med.html" class="footer__link">Hyaluron5 Med</a>
+          <a href="products/intimo-med.html" class="footer__link">Intimo+ Med</a>
+        </div>
+        <div>
+          <p class="footer__col-title" data-i18n="footer.contacts">Контакти</p>
+          <a href="tel:+380444514740" class="footer__link">+38 (044) 451 47 40</a>
+          <a href="mailto:info@elfapharm.com" class="footer__link">info@elfapharm.com</a>
+          <p class="footer__link" style="cursor:default;">Пн–Пт: 9:00–18:00</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span data-i18n="footer.copyright">© 2026 Elfa Pharm. Усі права захищені.</span>
+        <div class="footer__legal">
+          <a href="#" data-i18n="footer.privacy">Політика конфіденційності</a>
+          <a href="#" data-i18n="footer.terms">Умови використання</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 12V4M8 4L4 8M8 4L12 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <script src="js/main.js"></script>
+</body>
+</html>
